@@ -1,0 +1,71 @@
+account_id,total_arr,renewal_exposure,revenue_at_risk,active_contracts,account_name,industry,segment,region,owner_rep_id,rep_name,team,customer_since,employee_count,account_health_score
+ACCT-0001,73706.64,73706.64,0.0,1,Northstar Systems 1,Financial Services,Enterprise,Southeast,SR-002,Morgan Lee,Enterprise,2019-07-26,1829,85
+ACCT-0003,92658.01999999999,0.0,0.0,2,Pioneer Systems 3,Technology,Mid-Market,West,SR-009,Reese Walker,Commercial,2020-06-21,944,79
+ACCT-0004,22250.17,22250.17,22250.17,1,Apex Systems 4,Technology,SMB,Southwest,SR-005,Casey Nguyen,Commercial,2021-10-25,594,51
+ACCT-0006,41257.48,0.0,0.0,1,Oak Valley Group 6,Public Sector,Mid-Market,Northeast,SR-006,Riley Carter,Commercial,2024-01-06,280,66
+ACCT-0007,42347.52,42347.52,0.0,1,Clearwater Logistics 7,Hospitality,Mid-Market,Southeast,SR-002,Morgan Lee,Enterprise,2024-06-22,418,87
+ACCT-0008,45185.62,0.0,0.0,1,Summit Partners 8,Retail,Enterprise,Southeast,SR-002,Morgan Lee,Enterprise,2020-08-11,1804,66
+ACCT-0010,159553.46000000002,0.0,0.0,2,Evergreen Logistics 10,Retail,SMB,Southwest,SR-005,Casey Nguyen,Commercial,2024-10-31,1325,52
+ACCT-0011,208520.45,89873.47,0.0,3,Cedar Holdings 11,Technology,SMB,West,SR-009,Reese Walker,Commercial,2021-01-10,1335,86
+ACCT-0013,136631.47999999998,0.0,0.0,2,Ironwood Services 13,Hospitality,Enterprise,Southwest,SR-005,Casey Nguyen,Commercial,2020-05-20,8329,67
+ACCT-0015,111973.27,0.0,0.0,2,Cedar Services 15,Public Sector,Mid-Market,Southeast,SR-007,Drew Patel,Commercial,2019-01-08,1572,45
+ACCT-0016,56069.22,0.0,0.0,1,Cedar Logistics 16,Technology,Enterprise,Southeast,SR-002,Morgan Lee,Enterprise,2024-09-08,1190,66
+ACCT-0017,79392.83,0.0,0.0,2,Harbor Services 17,Education,Mid-Market,Southeast,SR-007,Drew Patel,Commercial,2024-03-16,1787,42
+ACCT-0018,37876.06,0.0,0.0,1,Pioneer Partners 18,Hospitality,Mid-Market,Southeast,SR-002,Morgan Lee,Enterprise,2019-04-02,626,69
+ACCT-0019,241059.18,23479.08,23479.08,3,Silverline Logistics 19,Education,Mid-Market,Midwest,SR-003,Jordan Smith,Enterprise,2023-08-13,1585,53
+ACCT-0021,57970.41,0.0,0.0,1,Oak Valley Systems 21,Healthcare,Enterprise,West,SR-004,Taylor Brooks,Enterprise,2024-09-19,5460,73
+ACCT-0022,231435.62,0.0,0.0,3,Blue Ridge Partners 22,Financial Services,Enterprise,Northeast,SR-001,Avery Johnson,Enterprise,2018-08-26,4096,98
+ACCT-0024,97076.2,59132.02,0.0,2,Harbor Services 24,Manufacturing,Enterprise,Midwest,SR-003,Jordan Smith,Enterprise,2020-12-21,8795,97
+ACCT-0027,186940.19,86479.61,0.0,3,Pioneer Systems 27,Financial Services,Enterprise,Northeast,SR-006,Riley Carter,Commercial,2018-01-30,1313,87
+ACCT-0028,45704.96,0.0,0.0,1,Ironwood Group 28,Hospitality,Enterprise,Northeast,SR-001,Avery Johnson,Enterprise,2018-10-18,8573,57
+ACCT-0029,351278.34,0.0,0.0,4,Summit Services 29,Manufacturing,Mid-Market,Southwest,SR-005,Casey Nguyen,Commercial,2024-05-27,1205,72
+ACCT-0030,74867.70000000001,0.0,0.0,2,Oak Valley Holdings 30,Financial Services,SMB,West,SR-004,Taylor Brooks,Enterprise,2019-01-22,223,84
+ACCT-0031,27658.9,27658.9,0.0,1,Keystone Holdings 31,Healthcare,Mid-Market,Southeast,SR-007,Drew Patel,Commercial,2025-07-21,1363,83
+ACCT-0032,168053.16,0.0,0.0,3,Silverline Partners 32,Retail,Enterprise,Southeast,SR-002,Morgan Lee,Enterprise,2020-10-15,3289,54
+ACCT-0033,0.0,-56431.3,0.0,1,Keystone Systems 33,Education,Mid-Market,West,SR-009,Reese Walker,Commercial,2023-03-10,536,97
+ACCT-0034,28784.91,0.0,0.0,1,Clearwater Services 34,Retail,Mid-Market,Southeast,SR-002,Morgan Lee,Enterprise,2018-07-27,1360,76
+ACCT-0035,0.0,0.0,0.0,1,Ironwood Systems 35,Manufacturing,SMB,Northeast,SR-001,Avery Johnson,Enterprise,2022-07-23,1019,72
+ACCT-0036,86310.01,0.0,0.0,3,Ironwood Group 36,Manufacturing,SMB,West,SR-004,Taylor Brooks,Enterprise,2022-04-02,29,66
+ACCT-0037,179599.04,0.0,0.0,3,Oak Valley Holdings 37,Education,SMB,Southwest,SR-005,Casey Nguyen,Commercial,2022-09-29,1451,88
+ACCT-0038,95200.92,0.0,0.0,1,Harbor Systems 38,Financial Services,Mid-Market,West,SR-009,Reese Walker,Commercial,2021-04-30,470,45
+ACCT-0039,167208.21,0.0,0.0,2,Apex Logistics 39,Hospitality,SMB,Southwest,SR-010,Cameron Diaz,Commercial,2018-08-23,127,79
+ACCT-0040,151725.76,99579.43,99579.43,2,Clearwater Services 40,Manufacturing,Mid-Market,Midwest,SR-008,Quinn Jackson,Commercial,2018-08-21,1065,47
+ACCT-0041,116388.73000000001,0.0,0.0,2,Brightline Logistics 41,Financial Services,Enterprise,Midwest,SR-003,Jordan Smith,Enterprise,2022-07-12,2114,98
+ACCT-0042,148995.64,0.0,0.0,2,Redstone Group 42,Retail,Mid-Market,Southwest,SR-010,Cameron Diaz,Commercial,2022-09-14,1371,79
+ACCT-0043,50385.45,0.0,0.0,1,Ironwood Partners 43,Financial Services,Mid-Market,Southwest,SR-010,Cameron Diaz,Commercial,2025-07-06,1491,62
+ACCT-0044,85950.53,0.0,0.0,2,Cedar Logistics 44,Education,Mid-Market,West,SR-004,Taylor Brooks,Enterprise,2023-02-16,672,90
+ACCT-0045,100074.89,0.0,0.0,2,Redstone Services 45,Retail,Enterprise,Southeast,SR-002,Morgan Lee,Enterprise,2018-10-28,8958,55
+ACCT-0046,306049.19999999995,52475.7,52475.7,3,Ironwood Partners 46,Retail,Mid-Market,West,SR-009,Reese Walker,Commercial,2020-09-27,781,60
+ACCT-0047,32511.93,0.0,0.0,1,Pioneer Logistics 47,Education,Mid-Market,Midwest,SR-003,Jordan Smith,Enterprise,2024-11-10,1677,83
+ACCT-0048,67741.6,0.0,0.0,1,Clearwater Services 48,Education,Enterprise,West,SR-009,Reese Walker,Commercial,2025-06-10,1847,98
+ACCT-0049,68375.14,0.0,0.0,2,Ironwood Group 49,Manufacturing,Mid-Market,Midwest,SR-003,Jordan Smith,Enterprise,2021-01-20,602,80
+ACCT-0050,283722.77,0.0,0.0,2,Summit Logistics 50,Education,SMB,West,SR-004,Taylor Brooks,Enterprise,2023-09-02,1025,58
+ACCT-0051,107289.62,31048.45,0.0,2,Keystone Partners 51,Healthcare,Enterprise,Northeast,SR-001,Avery Johnson,Enterprise,2018-01-15,5614,91
+ACCT-0052,287368.2,0.0,0.0,2,Northstar Systems 52,Public Sector,Mid-Market,Midwest,SR-003,Jordan Smith,Enterprise,2024-03-09,1470,69
+ACCT-0053,285307.52,0.0,0.0,3,Brightline Logistics 53,Manufacturing,Enterprise,West,SR-009,Reese Walker,Commercial,2024-02-13,740,95
+ACCT-0054,288931.92,150538.7,0.0,3,Cedar Holdings 54,Manufacturing,Mid-Market,Northeast,SR-006,Riley Carter,Commercial,2018-06-21,656,65
+ACCT-0056,161642.15,31793.06,31793.06,3,Keystone Services 56,Manufacturing,SMB,West,SR-009,Reese Walker,Commercial,2020-08-27,1795,52
+ACCT-0058,159164.19,0.0,0.0,4,Oak Valley Logistics 58,Retail,Mid-Market,West,SR-004,Taylor Brooks,Enterprise,2022-04-16,104,96
+ACCT-0059,280322.02,0.0,0.0,2,Clearwater Holdings 59,Hospitality,Enterprise,Midwest,SR-008,Quinn Jackson,Commercial,2021-06-04,3878,56
+ACCT-0060,56401.69,25374.49,25374.49,2,Keystone Partners 60,Education,Mid-Market,Northeast,SR-001,Avery Johnson,Enterprise,2018-10-12,1608,59
+ACCT-0061,103307.47,54037.2,0.0,2,Keystone Logistics 61,Hospitality,Mid-Market,Northeast,SR-006,Riley Carter,Commercial,2018-04-24,261,98
+ACCT-0062,40574.83,0.0,0.0,1,Northstar Group 62,Retail,Enterprise,Southwest,SR-005,Casey Nguyen,Commercial,2024-09-09,7269,64
+ACCT-0063,129881.59,0.0,0.0,4,Pioneer Group 63,Technology,Mid-Market,Northeast,SR-006,Riley Carter,Commercial,2024-06-19,414,58
+ACCT-0064,278609.17,0.0,0.0,3,Apex Services 64,Financial Services,SMB,Northeast,SR-001,Avery Johnson,Enterprise,2022-01-31,908,46
+ACCT-0065,63869.19,0.0,0.0,1,Evergreen Group 65,Education,Mid-Market,Northeast,SR-006,Riley Carter,Commercial,2023-09-09,658,84
+ACCT-0068,188527.6,0.0,0.0,2,Summit Holdings 68,Hospitality,Mid-Market,Northeast,SR-001,Avery Johnson,Enterprise,2023-03-20,929,70
+ACCT-0070,192252.71000000002,0.0,0.0,2,Redstone Partners 70,Retail,Mid-Market,West,SR-009,Reese Walker,Commercial,2020-08-20,1402,61
+ACCT-0072,210619.79,0.0,0.0,3,Ironwood Logistics 72,Financial Services,Mid-Market,Southeast,SR-002,Morgan Lee,Enterprise,2025-10-23,811,73
+ACCT-0073,109492.60999999999,18442.67,0.0,3,Evergreen Logistics 73,Healthcare,Mid-Market,Southeast,SR-007,Drew Patel,Commercial,2019-03-13,1619,69
+ACCT-0074,318699.86,0.0,0.0,4,Silverline Services 74,Public Sector,Enterprise,West,SR-004,Taylor Brooks,Enterprise,2018-07-25,4232,96
+ACCT-0077,174555.89,0.0,0.0,2,Oak Valley Systems 77,Education,Mid-Market,Midwest,SR-008,Quinn Jackson,Commercial,2023-11-06,1017,82
+ACCT-0078,172046.03999999998,109068.68,109068.68,2,Brightline Logistics 78,Education,Mid-Market,West,SR-004,Taylor Brooks,Enterprise,2020-08-18,581,63
+ACCT-0079,115790.09,0.0,0.0,1,Brightline Systems 79,Manufacturing,SMB,Northeast,SR-006,Riley Carter,Commercial,2020-08-05,809,86
+ACCT-0081,173129.12,0.0,0.0,1,Clearwater Holdings 81,Technology,Enterprise,Southeast,SR-007,Drew Patel,Commercial,2024-07-20,470,96
+ACCT-0083,49207.28,0.0,0.0,1,Silverline Services 83,Financial Services,Mid-Market,Southeast,SR-007,Drew Patel,Commercial,2023-06-23,474,59
+ACCT-0085,24389.38,0.0,0.0,1,Pioneer Group 85,Technology,SMB,Midwest,SR-003,Jordan Smith,Enterprise,2024-08-21,1180,84
+ACCT-0086,36294.71,0.0,0.0,2,Keystone Systems 86,Public Sector,Enterprise,Northeast,SR-001,Avery Johnson,Enterprise,2020-01-15,973,58
+ACCT-0087,409081.0,31655.87,0.0,4,Harbor Partners 87,Hospitality,Mid-Market,Southeast,SR-007,Drew Patel,Commercial,2022-04-02,594,90
+ACCT-0088,260822.66,0.0,0.0,2,Brightline Holdings 88,Healthcare,Mid-Market,Southeast,SR-007,Drew Patel,Commercial,2024-01-19,131,64
+ACCT-0089,70561.07,0.0,0.0,2,Oak Valley Logistics 89,Healthcare,Mid-Market,West,SR-004,Taylor Brooks,Enterprise,2018-05-08,531,54
+ACCT-0090,63390.9,0.0,0.0,1,Summit Systems 90,Public Sector,Mid-Market,Northeast,SR-001,Avery Johnson,Enterprise,2025-07-05,259,78

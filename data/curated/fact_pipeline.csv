@@ -1,0 +1,261 @@
+opportunity_id,account_id,product_id,stage,probability,opportunity_amount,created_date,expected_close_date,source,forecast_category,product_name,product_category,base_arr,weighted_pipeline,is_open,is_closed_won,is_closed_lost
+OPP-00001,ACCT-0028,P-400,Negotiation,0.75,33970.72,2026-01-28,2026-05-22,Expansion,Pipeline,Implementation Services,Services,36000,25478.04,True,False,False
+OPP-00002,ACCT-0021,P-300,Prospecting,0.15,39783.46,2025-01-14,2025-04-23,Renewal,Omitted,Premium Support,Services,24000,5967.518999999999,True,False,False
+OPP-00003,ACCT-0026,P-100,Negotiation,0.75,77399.02,2026-03-02,2026-08-29,Partner,Pipeline,Analytics Platform,Software,72000,58049.265,True,False,False
+OPP-00004,ACCT-0073,P-100,Qualification,0.3,55488.55,2025-08-08,2025-11-30,Partner,Pipeline,Analytics Platform,Software,72000,16646.565,True,False,False
+OPP-00005,ACCT-0054,P-400,Prospecting,0.15,67960.44,2025-07-05,2025-11-19,Renewal,Best Case,Implementation Services,Services,36000,10194.066,True,False,False
+OPP-00006,ACCT-0067,P-300,Negotiation,0.75,48134.94,2026-04-16,2026-09-20,Renewal,Omitted,Premium Support,Services,24000,36101.205,True,False,False
+OPP-00007,ACCT-0076,P-300,Qualification,0.3,27314.99,2025-05-06,2025-06-17,Renewal,Best Case,Premium Support,Services,24000,8194.497,True,False,False
+OPP-00008,ACCT-0060,P-500,Negotiation,0.75,12604.05,2025-07-14,2025-10-28,Partner,Best Case,Governance Add-On,Software,18000,9453.037499999999,True,False,False
+OPP-00009,ACCT-0063,P-200,Qualification,0.3,61527.73,2025-05-13,2025-08-28,Expansion,Commit,Data Integration,Software,54000,18458.319,True,False,False
+OPP-00010,ACCT-0072,P-100,Proposal,0.55,77210.86,2025-04-08,2025-05-19,Renewal,Omitted,Analytics Platform,Software,72000,42465.973000000005,True,False,False
+OPP-00011,ACCT-0072,P-200,Negotiation,0.75,77452.49,2025-11-27,2026-04-21,Inbound,Pipeline,Data Integration,Software,54000,58089.36750000001,True,False,False
+OPP-00012,ACCT-0038,P-200,Proposal,0.55,97844.22,2025-05-05,2025-08-11,Partner,Omitted,Data Integration,Software,54000,53814.321,True,False,False
+OPP-00013,ACCT-0071,P-500,Qualification,0.3,22119.93,2026-01-17,2026-06-26,Renewal,Commit,Governance Add-On,Software,18000,6635.979,True,False,False
+OPP-00014,ACCT-0040,P-300,Qualification,0.3,28853.01,2026-01-05,2026-03-15,Expansion,Best Case,Premium Support,Services,24000,8655.902999999998,True,False,False
+OPP-00015,ACCT-0025,P-200,Negotiation,0.75,127389.36,2025-05-22,2025-11-08,Expansion,Commit,Data Integration,Software,54000,95542.02,True,False,False
+OPP-00016,ACCT-0013,P-200,Qualification,0.3,63664.29,2025-07-04,2025-09-07,Expansion,Best Case,Data Integration,Software,54000,19099.287,True,False,False
+OPP-00017,ACCT-0036,P-100,Closed Lost,0.0,134674.59,2025-10-11,2026-01-13,Outbound,Omitted,Analytics Platform,Software,72000,0.0,False,False,True
+OPP-00018,ACCT-0014,P-100,Negotiation,0.75,102299.07,2025-08-29,2026-01-18,Outbound,Pipeline,Analytics Platform,Software,72000,76724.3025,True,False,False
+OPP-00019,ACCT-0033,P-400,Prospecting,0.15,54380.03,2025-02-03,2025-06-05,Expansion,Pipeline,Implementation Services,Services,36000,8157.004499999999,True,False,False
+OPP-00020,ACCT-0020,P-200,Closed Won,1.0,129025.26,2025-06-05,2025-07-16,Inbound,Omitted,Data Integration,Software,54000,129025.26,False,True,False
+OPP-00021,ACCT-0078,P-500,Closed Won,1.0,23681.91,2025-04-26,2025-09-26,Renewal,Commit,Governance Add-On,Software,18000,23681.91,False,True,False
+OPP-00022,ACCT-0076,P-400,Qualification,0.3,61806.75,2025-11-14,2025-12-19,Inbound,Best Case,Implementation Services,Services,36000,18542.024999999998,True,False,False
+OPP-00023,ACCT-0081,P-200,Qualification,0.3,57767.26,2025-02-11,2025-04-12,Expansion,Pipeline,Data Integration,Software,54000,17330.178,True,False,False
+OPP-00024,ACCT-0021,P-100,Proposal,0.55,106008.97,2025-12-19,2026-06-09,Inbound,Best Case,Analytics Platform,Software,72000,58304.93350000001,True,False,False
+OPP-00025,ACCT-0037,P-300,Negotiation,0.75,44470.17,2025-08-21,2025-09-28,Partner,Best Case,Premium Support,Services,24000,33352.6275,True,False,False
+OPP-00026,ACCT-0055,P-100,Proposal,0.55,161259.84,2025-11-28,2026-01-25,Outbound,Pipeline,Analytics Platform,Software,72000,88692.91200000001,True,False,False
+OPP-00027,ACCT-0008,P-200,Closed Won,1.0,122152.69,2025-11-01,2026-04-15,Renewal,Pipeline,Data Integration,Software,54000,122152.69,False,True,False
+OPP-00028,ACCT-0060,P-300,Negotiation,0.75,38279.23,2025-05-20,2025-10-15,Renewal,Pipeline,Premium Support,Services,24000,28709.4225,True,False,False
+OPP-00029,ACCT-0077,P-100,Closed Won,1.0,122867.92,2026-01-12,2026-04-24,Inbound,Pipeline,Analytics Platform,Software,72000,122867.92,False,True,False
+OPP-00030,ACCT-0030,P-500,Negotiation,0.75,29851.78,2025-01-11,2025-04-09,Outbound,Omitted,Governance Add-On,Software,18000,22388.835,True,False,False
+OPP-00031,ACCT-0067,P-400,Closed Won,1.0,50860.75,2025-04-03,2025-09-19,Renewal,Pipeline,Implementation Services,Services,36000,50860.75,False,True,False
+OPP-00032,ACCT-0061,P-300,Proposal,0.55,51624.79,2025-06-14,2025-07-30,Partner,Omitted,Premium Support,Services,24000,28393.634500000004,True,False,False
+OPP-00033,ACCT-0089,P-400,Qualification,0.3,25711.92,2025-07-25,2026-01-01,Inbound,Commit,Implementation Services,Services,36000,7713.575999999999,True,False,False
+OPP-00034,ACCT-0033,P-300,Prospecting,0.15,51926.24,2026-01-31,2026-06-03,Inbound,Omitted,Premium Support,Services,24000,7788.936,True,False,False
+OPP-00035,ACCT-0053,P-100,Qualification,0.3,142111.84,2025-07-05,2025-12-31,Renewal,Pipeline,Analytics Platform,Software,72000,42633.551999999996,True,False,False
+OPP-00036,ACCT-0027,P-300,Proposal,0.55,34000.88,2026-04-20,2026-07-22,Renewal,Pipeline,Premium Support,Services,24000,18700.484,True,False,False
+OPP-00037,ACCT-0004,P-500,Closed Won,1.0,21488.63,2025-12-30,2026-02-28,Inbound,Omitted,Governance Add-On,Software,18000,21488.63,False,True,False
+OPP-00038,ACCT-0012,P-200,Closed Lost,0.0,78706.83,2026-04-13,2026-06-01,Inbound,Best Case,Data Integration,Software,54000,0.0,False,False,True
+OPP-00039,ACCT-0064,P-300,Proposal,0.55,50658.41,2025-05-20,2025-09-23,Renewal,Best Case,Premium Support,Services,24000,27862.125500000006,True,False,False
+OPP-00040,ACCT-0059,P-500,Prospecting,0.15,27709.59,2025-04-08,2025-09-28,Outbound,Pipeline,Governance Add-On,Software,18000,4156.4385,True,False,False
+OPP-00041,ACCT-0036,P-400,Qualification,0.3,40231.88,2026-02-08,2026-07-07,Inbound,Commit,Implementation Services,Services,36000,12069.563999999998,True,False,False
+OPP-00042,ACCT-0039,P-500,Negotiation,0.75,38955.71,2025-12-04,2026-04-28,Renewal,Omitted,Governance Add-On,Software,18000,29216.7825,True,False,False
+OPP-00043,ACCT-0045,P-300,Proposal,0.55,34724.47,2025-10-06,2026-01-30,Partner,Best Case,Premium Support,Services,24000,19098.4585,True,False,False
+OPP-00044,ACCT-0090,P-200,Negotiation,0.75,39224.67,2025-04-30,2025-09-02,Renewal,Omitted,Data Integration,Software,54000,29418.5025,True,False,False
+OPP-00045,ACCT-0050,P-200,Proposal,0.55,82566.51,2025-01-19,2025-03-12,Expansion,Commit,Data Integration,Software,54000,45411.580500000004,True,False,False
+OPP-00046,ACCT-0013,P-400,Prospecting,0.15,24366.9,2026-04-12,2026-08-26,Outbound,Omitted,Implementation Services,Services,36000,3655.0350000000003,True,False,False
+OPP-00047,ACCT-0084,P-200,Prospecting,0.15,67094.04,2026-02-05,2026-05-03,Renewal,Pipeline,Data Integration,Software,54000,10064.105999999998,True,False,False
+OPP-00048,ACCT-0043,P-500,Proposal,0.55,34339.6,2025-06-12,2025-12-09,Renewal,Pipeline,Governance Add-On,Software,18000,18886.780000000002,True,False,False
+OPP-00049,ACCT-0080,P-100,Qualification,0.3,172475.67,2025-12-17,2026-03-20,Inbound,Omitted,Analytics Platform,Software,72000,51742.701,True,False,False
+OPP-00050,ACCT-0013,P-100,Proposal,0.55,160631.43,2025-12-22,2026-03-28,Inbound,Commit,Analytics Platform,Software,72000,88347.2865,True,False,False
+OPP-00051,ACCT-0008,P-300,Qualification,0.3,25856.29,2025-08-09,2025-10-05,Renewal,Best Case,Premium Support,Services,24000,7756.887,True,False,False
+OPP-00052,ACCT-0022,P-200,Prospecting,0.15,93662.63,2026-03-22,2026-07-17,Outbound,Omitted,Data Integration,Software,54000,14049.3945,True,False,False
+OPP-00053,ACCT-0075,P-200,Qualification,0.3,78529.41,2025-11-23,2026-02-16,Inbound,Omitted,Data Integration,Software,54000,23558.823,True,False,False
+OPP-00054,ACCT-0037,P-500,Prospecting,0.15,42811.03,2025-08-15,2025-12-01,Partner,Omitted,Governance Add-On,Software,18000,6421.6545,True,False,False
+OPP-00055,ACCT-0089,P-300,Proposal,0.55,57573.69,2025-06-04,2025-08-13,Renewal,Pipeline,Premium Support,Services,24000,31665.529500000004,True,False,False
+OPP-00056,ACCT-0031,P-400,Negotiation,0.75,85939.6,2025-10-22,2026-01-25,Partner,Pipeline,Implementation Services,Services,36000,64454.700000000004,True,False,False
+OPP-00057,ACCT-0085,P-400,Qualification,0.3,80768.87,2025-10-17,2025-11-18,Renewal,Commit,Implementation Services,Services,36000,24230.660999999996,True,False,False
+OPP-00058,ACCT-0030,P-500,Closed Won,1.0,31258.07,2025-04-23,2025-06-30,Outbound,Pipeline,Governance Add-On,Software,18000,31258.07,False,True,False
+OPP-00059,ACCT-0081,P-100,Qualification,0.3,119826.3,2025-08-14,2025-09-11,Outbound,Pipeline,Analytics Platform,Software,72000,35947.89,True,False,False
+OPP-00060,ACCT-0038,P-300,Closed Won,1.0,21150.71,2025-03-31,2025-06-10,Expansion,Commit,Premium Support,Services,24000,21150.71,False,True,False
+OPP-00061,ACCT-0068,P-500,Closed Won,1.0,19794.56,2026-03-02,2026-05-03,Renewal,Commit,Governance Add-On,Software,18000,19794.56,False,True,False
+OPP-00062,ACCT-0044,P-100,Proposal,0.55,141823.09,2025-02-08,2025-04-05,Outbound,Omitted,Analytics Platform,Software,72000,78002.6995,True,False,False
+OPP-00063,ACCT-0072,P-300,Prospecting,0.15,26707.26,2025-07-22,2025-08-14,Inbound,Omitted,Premium Support,Services,24000,4006.0889999999995,True,False,False
+OPP-00064,ACCT-0048,P-300,Negotiation,0.75,20150.54,2026-02-26,2026-06-21,Outbound,Omitted,Premium Support,Services,24000,15112.905,True,False,False
+OPP-00065,ACCT-0004,P-500,Closed Won,1.0,40530.56,2025-10-15,2026-01-26,Outbound,Pipeline,Governance Add-On,Software,18000,40530.56,False,True,False
+OPP-00066,ACCT-0082,P-400,Closed Won,1.0,30750.58,2025-06-04,2025-10-06,Inbound,Pipeline,Implementation Services,Services,36000,30750.58,False,True,False
+OPP-00067,ACCT-0039,P-400,Prospecting,0.15,31946.84,2025-05-01,2025-10-05,Renewal,Commit,Implementation Services,Services,36000,4792.026,True,False,False
+OPP-00068,ACCT-0086,P-500,Proposal,0.55,39590.53,2026-01-16,2026-03-16,Inbound,Omitted,Governance Add-On,Software,18000,21774.7915,True,False,False
+OPP-00069,ACCT-0079,P-400,Closed Lost,0.0,66887.68,2025-05-24,2025-06-21,Outbound,Omitted,Implementation Services,Services,36000,0.0,False,False,True
+OPP-00070,ACCT-0057,P-200,Closed Won,1.0,86552.02,2025-02-20,2025-06-14,Partner,Pipeline,Data Integration,Software,54000,86552.02,False,True,False
+OPP-00071,ACCT-0051,P-300,Qualification,0.3,19450.28,2025-03-04,2025-07-18,Outbound,Pipeline,Premium Support,Services,24000,5835.084,True,False,False
+OPP-00072,ACCT-0007,P-300,Qualification,0.3,24218.63,2025-03-06,2025-08-17,Expansion,Best Case,Premium Support,Services,24000,7265.589,True,False,False
+OPP-00073,ACCT-0076,P-200,Closed Won,1.0,108277.83,2025-04-30,2025-08-12,Expansion,Pipeline,Data Integration,Software,54000,108277.83,False,True,False
+OPP-00074,ACCT-0036,P-200,Closed Lost,0.0,110559.56,2025-10-04,2025-12-27,Inbound,Pipeline,Data Integration,Software,54000,0.0,False,False,True
+OPP-00075,ACCT-0017,P-100,Qualification,0.3,120995.47,2026-02-08,2026-04-29,Inbound,Best Case,Analytics Platform,Software,72000,36298.640999999996,True,False,False
+OPP-00076,ACCT-0034,P-100,Prospecting,0.15,61119.81,2025-08-04,2026-01-05,Inbound,Omitted,Analytics Platform,Software,72000,9167.9715,True,False,False
+OPP-00077,ACCT-0058,P-300,Proposal,0.55,36761.22,2025-02-25,2025-07-10,Expansion,Pipeline,Premium Support,Services,24000,20218.671000000002,True,False,False
+OPP-00078,ACCT-0085,P-500,Qualification,0.3,13616.0,2025-11-26,2025-12-23,Renewal,Omitted,Governance Add-On,Software,18000,4084.7999999999997,True,False,False
+OPP-00079,ACCT-0055,P-100,Proposal,0.55,56059.83,2026-04-11,2026-08-22,Inbound,Commit,Analytics Platform,Software,72000,30832.906500000005,True,False,False
+OPP-00080,ACCT-0078,P-200,Prospecting,0.15,94925.75,2025-05-21,2025-11-16,Expansion,Commit,Data Integration,Software,54000,14238.8625,True,False,False
+OPP-00081,ACCT-0049,P-500,Proposal,0.55,30770.94,2025-08-21,2026-01-17,Inbound,Pipeline,Governance Add-On,Software,18000,16924.017,True,False,False
+OPP-00082,ACCT-0084,P-500,Negotiation,0.75,25923.98,2025-04-21,2025-08-29,Outbound,Omitted,Governance Add-On,Software,18000,19442.985,True,False,False
+OPP-00083,ACCT-0044,P-400,Proposal,0.55,43090.55,2026-01-09,2026-02-22,Partner,Commit,Implementation Services,Services,36000,23699.802500000005,True,False,False
+OPP-00084,ACCT-0048,P-200,Negotiation,0.75,43720.74,2025-08-31,2025-10-07,Inbound,Pipeline,Data Integration,Software,54000,32790.555,True,False,False
+OPP-00085,ACCT-0056,P-100,Closed Won,1.0,116902.71,2025-07-10,2025-09-01,Expansion,Commit,Analytics Platform,Software,72000,116902.71,False,True,False
+OPP-00086,ACCT-0086,P-100,Proposal,0.55,156179.61,2026-03-24,2026-07-30,Inbound,Commit,Analytics Platform,Software,72000,85898.7855,True,False,False
+OPP-00087,ACCT-0077,P-300,Qualification,0.3,24535.03,2025-10-23,2026-03-21,Renewal,Best Case,Premium Support,Services,24000,7360.508999999999,True,False,False
+OPP-00088,ACCT-0014,P-300,Closed Won,1.0,47629.44,2025-07-08,2025-08-26,Expansion,Best Case,Premium Support,Services,24000,47629.44,False,True,False
+OPP-00089,ACCT-0055,P-500,Closed Lost,0.0,31027.56,2026-02-24,2026-08-22,Expansion,Pipeline,Governance Add-On,Software,18000,0.0,False,False,True
+OPP-00090,ACCT-0078,P-300,Prospecting,0.15,54304.58,2025-05-20,2025-08-27,Partner,Pipeline,Premium Support,Services,24000,8145.687,True,False,False
+OPP-00091,ACCT-0024,P-200,Negotiation,0.75,48507.15,2025-07-25,2025-08-31,Inbound,Pipeline,Data Integration,Software,54000,36380.3625,True,False,False
+OPP-00092,ACCT-0068,P-200,Proposal,0.55,49975.18,2025-08-21,2025-12-06,Partner,Commit,Data Integration,Software,54000,27486.349000000002,True,False,False
+OPP-00093,ACCT-0073,P-500,Prospecting,0.15,16658.41,2025-01-27,2025-03-27,Expansion,Pipeline,Governance Add-On,Software,18000,2498.7615,True,False,False
+OPP-00094,ACCT-0087,P-100,Qualification,0.3,107993.37,2025-12-05,2026-04-12,Renewal,Omitted,Analytics Platform,Software,72000,32398.011,True,False,False
+OPP-00095,ACCT-0035,P-200,Closed Won,1.0,75726.84,2025-02-28,2025-06-16,Partner,Omitted,Data Integration,Software,54000,75726.84,False,True,False
+OPP-00096,ACCT-0068,P-300,Prospecting,0.15,17900.84,2025-07-22,2026-01-11,Outbound,Commit,Premium Support,Services,24000,2685.1259999999997,True,False,False
+OPP-00097,ACCT-0028,P-200,Closed Won,1.0,46438.52,2025-05-29,2025-09-09,Renewal,Omitted,Data Integration,Software,54000,46438.52,False,True,False
+OPP-00098,ACCT-0023,P-200,Proposal,0.55,82374.79,2025-12-27,2026-03-15,Partner,Pipeline,Data Integration,Software,54000,45306.1345,True,False,False
+OPP-00099,ACCT-0051,P-100,Proposal,0.55,155425.86,2025-08-24,2025-10-02,Expansion,Omitted,Analytics Platform,Software,72000,85484.223,True,False,False
+OPP-00100,ACCT-0074,P-400,Negotiation,0.75,30655.92,2025-08-02,2025-11-04,Inbound,Commit,Implementation Services,Services,36000,22991.94,True,False,False
+OPP-00101,ACCT-0022,P-500,Proposal,0.55,14476.09,2025-12-20,2026-04-11,Inbound,Best Case,Governance Add-On,Software,18000,7961.849500000001,True,False,False
+OPP-00102,ACCT-0056,P-500,Proposal,0.55,39121.52,2025-02-10,2025-06-11,Partner,Best Case,Governance Add-On,Software,18000,21516.836,True,False,False
+OPP-00103,ACCT-0043,P-200,Prospecting,0.15,85242.16,2025-11-21,2026-01-09,Outbound,Commit,Data Integration,Software,54000,12786.324,True,False,False
+OPP-00104,ACCT-0045,P-200,Qualification,0.3,53742.19,2025-03-16,2025-06-09,Expansion,Best Case,Data Integration,Software,54000,16122.657,True,False,False
+OPP-00105,ACCT-0084,P-100,Prospecting,0.15,109058.75,2026-01-31,2026-07-30,Expansion,Omitted,Analytics Platform,Software,72000,16358.8125,True,False,False
+OPP-00106,ACCT-0088,P-500,Negotiation,0.75,38923.78,2025-11-16,2026-02-26,Partner,Best Case,Governance Add-On,Software,18000,29192.835,True,False,False
+OPP-00107,ACCT-0057,P-100,Proposal,0.55,147137.54,2025-11-20,2026-02-25,Expansion,Pipeline,Analytics Platform,Software,72000,80925.64700000001,True,False,False
+OPP-00108,ACCT-0046,P-500,Prospecting,0.15,12884.63,2025-08-25,2026-01-07,Partner,Commit,Governance Add-On,Software,18000,1932.6944999999998,True,False,False
+OPP-00109,ACCT-0010,P-100,Negotiation,0.75,105101.67,2025-09-17,2026-01-13,Expansion,Pipeline,Analytics Platform,Software,72000,78826.2525,True,False,False
+OPP-00110,ACCT-0058,P-500,Negotiation,0.75,26682.31,2025-06-14,2025-12-05,Outbound,Pipeline,Governance Add-On,Software,18000,20011.732500000002,True,False,False
+OPP-00111,ACCT-0058,P-100,Closed Won,1.0,170580.58,2026-03-05,2026-06-20,Inbound,Best Case,Analytics Platform,Software,72000,170580.58,False,True,False
+OPP-00112,ACCT-0006,P-200,Negotiation,0.75,84499.69,2025-08-13,2026-01-14,Outbound,Commit,Data Integration,Software,54000,63374.7675,True,False,False
+OPP-00113,ACCT-0048,P-300,Proposal,0.55,44113.7,2026-02-01,2026-05-18,Inbound,Commit,Premium Support,Services,24000,24262.535,True,False,False
+OPP-00114,ACCT-0009,P-300,Prospecting,0.15,27534.17,2025-12-14,2026-04-11,Expansion,Best Case,Premium Support,Services,24000,4130.125499999999,True,False,False
+OPP-00115,ACCT-0043,P-100,Negotiation,0.75,85889.2,2025-03-14,2025-07-01,Renewal,Best Case,Analytics Platform,Software,72000,64416.899999999994,True,False,False
+OPP-00116,ACCT-0077,P-100,Qualification,0.3,149261.28,2025-07-12,2025-10-24,Expansion,Pipeline,Analytics Platform,Software,72000,44778.384,True,False,False
+OPP-00117,ACCT-0083,P-400,Proposal,0.55,42858.56,2025-01-10,2025-05-02,Outbound,Commit,Implementation Services,Services,36000,23572.208000000002,True,False,False
+OPP-00118,ACCT-0063,P-200,Qualification,0.3,42392.1,2025-03-12,2025-05-10,Inbound,Pipeline,Data Integration,Software,54000,12717.63,True,False,False
+OPP-00119,ACCT-0085,P-300,Closed Won,1.0,40684.35,2025-11-13,2026-01-05,Outbound,Best Case,Premium Support,Services,24000,40684.35,False,True,False
+OPP-00120,ACCT-0024,P-500,Closed Won,1.0,13076.31,2025-03-26,2025-08-05,Partner,Best Case,Governance Add-On,Software,18000,13076.31,False,True,False
+OPP-00121,ACCT-0057,P-500,Qualification,0.3,19071.09,2026-01-19,2026-06-02,Outbound,Commit,Governance Add-On,Software,18000,5721.327,True,False,False
+OPP-00122,ACCT-0061,P-200,Proposal,0.55,78728.76,2025-10-20,2026-03-01,Partner,Omitted,Data Integration,Software,54000,43300.818,True,False,False
+OPP-00123,ACCT-0065,P-500,Proposal,0.55,36939.67,2025-03-24,2025-06-03,Outbound,Commit,Governance Add-On,Software,18000,20316.8185,True,False,False
+OPP-00124,ACCT-0007,P-400,Closed Won,1.0,68218.26,2025-10-11,2025-11-26,Expansion,Pipeline,Implementation Services,Services,36000,68218.26,False,True,False
+OPP-00125,ACCT-0037,P-100,Closed Won,1.0,160868.58,2025-05-20,2025-10-02,Outbound,Omitted,Analytics Platform,Software,72000,160868.58,False,True,False
+OPP-00126,ACCT-0012,P-200,Closed Won,1.0,123029.6,2026-03-29,2026-07-16,Renewal,Pipeline,Data Integration,Software,54000,123029.6,False,True,False
+OPP-00127,ACCT-0051,P-500,Proposal,0.55,23509.75,2025-07-17,2025-08-26,Inbound,Commit,Governance Add-On,Software,18000,12930.362500000001,True,False,False
+OPP-00128,ACCT-0013,P-300,Closed Won,1.0,27648.93,2025-03-12,2025-04-10,Renewal,Best Case,Premium Support,Services,24000,27648.93,False,True,False
+OPP-00129,ACCT-0061,P-400,Negotiation,0.75,24597.24,2026-04-09,2026-05-19,Outbound,Best Case,Implementation Services,Services,36000,18447.93,True,False,False
+OPP-00130,ACCT-0071,P-500,Proposal,0.55,19185.67,2025-02-26,2025-05-30,Inbound,Pipeline,Governance Add-On,Software,18000,10552.1185,True,False,False
+OPP-00131,ACCT-0031,P-400,Negotiation,0.75,27356.85,2025-11-15,2026-04-01,Renewal,Pipeline,Implementation Services,Services,36000,20517.637499999997,True,False,False
+OPP-00132,ACCT-0081,P-500,Negotiation,0.75,20875.07,2026-01-03,2026-02-28,Inbound,Commit,Governance Add-On,Software,18000,15656.3025,True,False,False
+OPP-00133,ACCT-0031,P-500,Proposal,0.55,28189.76,2025-12-07,2026-01-17,Partner,Pipeline,Governance Add-On,Software,18000,15504.368,True,False,False
+OPP-00134,ACCT-0068,P-500,Proposal,0.55,12340.53,2025-09-17,2026-02-25,Renewal,Pipeline,Governance Add-On,Software,18000,6787.291500000001,True,False,False
+OPP-00135,ACCT-0082,P-400,Closed Lost,0.0,45896.91,2025-05-10,2025-06-03,Inbound,Commit,Implementation Services,Services,36000,0.0,False,False,True
+OPP-00136,ACCT-0031,P-100,Closed Won,1.0,63609.61,2026-01-12,2026-04-27,Partner,Commit,Analytics Platform,Software,72000,63609.61,False,True,False
+OPP-00137,ACCT-0083,P-200,Closed Won,1.0,127787.41,2025-12-17,2026-05-04,Renewal,Best Case,Data Integration,Software,54000,127787.41,False,True,False
+OPP-00138,ACCT-0018,P-100,Negotiation,0.75,83773.76,2025-08-23,2025-09-21,Inbound,Best Case,Analytics Platform,Software,72000,62830.31999999999,True,False,False
+OPP-00139,ACCT-0006,P-300,Closed Lost,0.0,57143.15,2025-09-21,2026-01-20,Expansion,Omitted,Premium Support,Services,24000,0.0,False,False,True
+OPP-00140,ACCT-0033,P-100,Closed Won,1.0,91778.75,2025-04-08,2025-07-10,Inbound,Commit,Analytics Platform,Software,72000,91778.75,False,True,False
+OPP-00141,ACCT-0035,P-100,Closed Won,1.0,140456.77,2025-08-12,2025-12-12,Renewal,Commit,Analytics Platform,Software,72000,140456.77,False,True,False
+OPP-00142,ACCT-0024,P-400,Negotiation,0.75,40203.4,2025-07-08,2025-12-07,Inbound,Omitted,Implementation Services,Services,36000,30152.550000000003,True,False,False
+OPP-00143,ACCT-0011,P-400,Negotiation,0.75,57764.89,2026-02-26,2026-05-03,Partner,Pipeline,Implementation Services,Services,36000,43323.667499999996,True,False,False
+OPP-00144,ACCT-0011,P-300,Negotiation,0.75,40910.11,2025-06-06,2025-10-18,Renewal,Best Case,Premium Support,Services,24000,30682.5825,True,False,False
+OPP-00145,ACCT-0089,P-400,Qualification,0.3,62135.64,2025-01-22,2025-05-12,Renewal,Commit,Implementation Services,Services,36000,18640.692,True,False,False
+OPP-00146,ACCT-0082,P-100,Prospecting,0.15,92577.2,2025-11-23,2026-03-26,Outbound,Pipeline,Analytics Platform,Software,72000,13886.58,True,False,False
+OPP-00147,ACCT-0019,P-500,Negotiation,0.75,15676.25,2025-08-13,2025-09-10,Outbound,Commit,Governance Add-On,Software,18000,11757.1875,True,False,False
+OPP-00148,ACCT-0047,P-400,Closed Lost,0.0,33066.6,2025-01-17,2025-07-10,Renewal,Commit,Implementation Services,Services,36000,0.0,False,False,True
+OPP-00149,ACCT-0048,P-400,Closed Won,1.0,56755.97,2025-10-21,2025-12-15,Renewal,Commit,Implementation Services,Services,36000,56755.97,False,True,False
+OPP-00150,ACCT-0084,P-300,Qualification,0.3,46498.34,2025-02-28,2025-03-26,Renewal,Omitted,Premium Support,Services,24000,13949.501999999999,True,False,False
+OPP-00151,ACCT-0072,P-100,Qualification,0.3,73835.87,2025-05-14,2025-09-25,Expansion,Commit,Analytics Platform,Software,72000,22150.761,True,False,False
+OPP-00152,ACCT-0089,P-400,Qualification,0.3,51878.69,2025-03-11,2025-04-18,Renewal,Pipeline,Implementation Services,Services,36000,15563.607,True,False,False
+OPP-00153,ACCT-0088,P-300,Negotiation,0.75,38699.88,2025-12-30,2026-02-04,Partner,Commit,Premium Support,Services,24000,29024.909999999996,True,False,False
+OPP-00154,ACCT-0021,P-200,Closed Won,1.0,46568.75,2025-09-18,2025-12-04,Outbound,Best Case,Data Integration,Software,54000,46568.75,False,True,False
+OPP-00155,ACCT-0031,P-400,Prospecting,0.15,46641.4,2025-10-11,2026-03-26,Expansion,Best Case,Implementation Services,Services,36000,6996.21,True,False,False
+OPP-00156,ACCT-0079,P-100,Prospecting,0.15,113037.65,2025-07-23,2025-12-12,Renewal,Pipeline,Analytics Platform,Software,72000,16955.6475,True,False,False
+OPP-00157,ACCT-0017,P-300,Negotiation,0.75,44164.58,2025-08-19,2026-01-05,Partner,Best Case,Premium Support,Services,24000,33123.435,True,False,False
+OPP-00158,ACCT-0071,P-500,Qualification,0.3,27540.21,2025-03-08,2025-07-16,Inbound,Pipeline,Governance Add-On,Software,18000,8262.063,True,False,False
+OPP-00159,ACCT-0067,P-200,Qualification,0.3,123432.73,2025-03-24,2025-07-04,Outbound,Commit,Data Integration,Software,54000,37029.818999999996,True,False,False
+OPP-00160,ACCT-0067,P-300,Closed Won,1.0,42272.4,2025-05-09,2025-07-18,Expansion,Commit,Premium Support,Services,24000,42272.4,False,True,False
+OPP-00161,ACCT-0017,P-300,Negotiation,0.75,42521.47,2025-02-17,2025-07-15,Expansion,Best Case,Premium Support,Services,24000,31891.1025,True,False,False
+OPP-00162,ACCT-0022,P-500,Negotiation,0.75,38239.7,2025-11-06,2026-02-20,Expansion,Pipeline,Governance Add-On,Software,18000,28679.774999999998,True,False,False
+OPP-00163,ACCT-0004,P-100,Prospecting,0.15,80146.64,2025-11-25,2026-05-11,Outbound,Omitted,Analytics Platform,Software,72000,12021.996,True,False,False
+OPP-00164,ACCT-0080,P-100,Proposal,0.55,83298.63,2025-11-18,2026-04-26,Partner,Omitted,Analytics Platform,Software,72000,45814.24650000001,True,False,False
+OPP-00165,ACCT-0032,P-400,Qualification,0.3,33359.07,2025-02-07,2025-03-14,Renewal,Omitted,Implementation Services,Services,36000,10007.721,True,False,False
+OPP-00166,ACCT-0060,P-200,Qualification,0.3,116510.34,2025-03-15,2025-06-23,Partner,Commit,Data Integration,Software,54000,34953.102,True,False,False
+OPP-00167,ACCT-0052,P-200,Closed Won,1.0,45134.38,2025-09-21,2026-03-03,Outbound,Omitted,Data Integration,Software,54000,45134.38,False,True,False
+OPP-00168,ACCT-0016,P-300,Proposal,0.55,17725.42,2025-03-14,2025-04-27,Renewal,Omitted,Premium Support,Services,24000,9748.981,True,False,False
+OPP-00169,ACCT-0032,P-200,Closed Won,1.0,53039.32,2025-10-23,2026-01-31,Outbound,Omitted,Data Integration,Software,54000,53039.32,False,True,False
+OPP-00170,ACCT-0066,P-400,Proposal,0.55,24860.11,2025-06-07,2025-11-01,Renewal,Omitted,Implementation Services,Services,36000,13673.060500000001,True,False,False
+OPP-00171,ACCT-0031,P-200,Negotiation,0.75,61688.17,2025-01-25,2025-02-26,Expansion,Omitted,Data Integration,Software,54000,46266.1275,True,False,False
+OPP-00172,ACCT-0037,P-500,Prospecting,0.15,15918.95,2025-02-25,2025-07-05,Partner,Commit,Governance Add-On,Software,18000,2387.8425,True,False,False
+OPP-00173,ACCT-0052,P-300,Prospecting,0.15,39196.31,2025-01-27,2025-07-11,Partner,Commit,Premium Support,Services,24000,5879.446499999999,True,False,False
+OPP-00174,ACCT-0010,P-400,Proposal,0.55,41022.4,2026-01-27,2026-07-06,Expansion,Pipeline,Implementation Services,Services,36000,22562.320000000003,True,False,False
+OPP-00175,ACCT-0017,P-100,Proposal,0.55,117086.81,2026-02-11,2026-05-28,Partner,Best Case,Analytics Platform,Software,72000,64397.745500000005,True,False,False
+OPP-00176,ACCT-0026,P-500,Proposal,0.55,13127.06,2025-09-14,2025-10-14,Outbound,Commit,Governance Add-On,Software,18000,7219.883000000001,True,False,False
+OPP-00177,ACCT-0061,P-500,Proposal,0.55,16103.1,2025-11-07,2026-04-07,Expansion,Commit,Governance Add-On,Software,18000,8856.705000000002,True,False,False
+OPP-00178,ACCT-0021,P-400,Closed Lost,0.0,60804.65,2026-01-14,2026-04-20,Expansion,Omitted,Implementation Services,Services,36000,0.0,False,False,True
+OPP-00179,ACCT-0073,P-300,Proposal,0.55,29512.06,2025-01-09,2025-05-03,Inbound,Omitted,Premium Support,Services,24000,16231.633000000002,True,False,False
+OPP-00180,ACCT-0075,P-300,Closed Won,1.0,40670.2,2026-01-07,2026-02-02,Partner,Best Case,Premium Support,Services,24000,40670.2,False,True,False
+OPP-00181,ACCT-0007,P-500,Proposal,0.55,36100.09,2025-09-26,2026-03-23,Renewal,Best Case,Governance Add-On,Software,18000,19855.0495,True,False,False
+OPP-00182,ACCT-0088,P-200,Prospecting,0.15,53129.12,2025-12-25,2026-02-11,Renewal,Commit,Data Integration,Software,54000,7969.368,True,False,False
+OPP-00183,ACCT-0054,P-200,Proposal,0.55,82521.94,2025-04-15,2025-08-18,Expansion,Omitted,Data Integration,Software,54000,45387.067,True,False,False
+OPP-00184,ACCT-0008,P-200,Proposal,0.55,129422.61,2025-10-15,2026-01-26,Renewal,Omitted,Data Integration,Software,54000,71182.4355,True,False,False
+OPP-00185,ACCT-0041,P-200,Proposal,0.55,86722.82,2025-09-30,2026-01-15,Partner,Omitted,Data Integration,Software,54000,47697.55100000001,True,False,False
+OPP-00186,ACCT-0025,P-200,Qualification,0.3,124070.38,2025-06-02,2025-08-18,Partner,Commit,Data Integration,Software,54000,37221.114,True,False,False
+OPP-00187,ACCT-0027,P-400,Qualification,0.3,82223.12,2025-06-28,2025-12-08,Partner,Commit,Implementation Services,Services,36000,24666.935999999998,True,False,False
+OPP-00188,ACCT-0016,P-500,Negotiation,0.75,37478.89,2025-07-14,2025-11-12,Outbound,Commit,Governance Add-On,Software,18000,28109.1675,True,False,False
+OPP-00189,ACCT-0006,P-300,Closed Lost,0.0,54408.4,2025-02-10,2025-05-29,Partner,Omitted,Premium Support,Services,24000,0.0,False,False,True
+OPP-00190,ACCT-0028,P-200,Closed Won,1.0,100888.19,2025-05-19,2025-10-29,Outbound,Pipeline,Data Integration,Software,54000,100888.19,False,True,False
+OPP-00191,ACCT-0079,P-500,Qualification,0.3,18808.66,2025-01-26,2025-06-30,Outbound,Pipeline,Governance Add-On,Software,18000,5642.598,True,False,False
+OPP-00192,ACCT-0013,P-400,Qualification,0.3,66315.1,2025-08-30,2025-10-14,Outbound,Pipeline,Implementation Services,Services,36000,19894.530000000002,True,False,False
+OPP-00193,ACCT-0071,P-200,Proposal,0.55,80218.89,2026-03-27,2026-08-15,Outbound,Commit,Data Integration,Software,54000,44120.389500000005,True,False,False
+OPP-00194,ACCT-0042,P-300,Negotiation,0.75,42996.55,2026-04-10,2026-05-22,Outbound,Pipeline,Premium Support,Services,24000,32247.412500000002,True,False,False
+OPP-00195,ACCT-0023,P-400,Closed Won,1.0,86221.82,2025-04-01,2025-04-30,Renewal,Omitted,Implementation Services,Services,36000,86221.82,False,True,False
+OPP-00196,ACCT-0024,P-300,Closed Won,1.0,39454.4,2025-01-05,2025-04-11,Inbound,Commit,Premium Support,Services,24000,39454.4,False,True,False
+OPP-00197,ACCT-0037,P-400,Closed Lost,0.0,54516.48,2025-10-06,2026-03-09,Outbound,Omitted,Implementation Services,Services,36000,0.0,False,False,True
+OPP-00198,ACCT-0035,P-200,Closed Won,1.0,104190.77,2025-06-19,2025-08-19,Partner,Best Case,Data Integration,Software,54000,104190.77,False,True,False
+OPP-00199,ACCT-0002,P-300,Closed Won,1.0,22970.79,2025-10-18,2025-12-26,Renewal,Omitted,Premium Support,Services,24000,22970.79,False,True,False
+OPP-00200,ACCT-0066,P-300,Prospecting,0.15,23360.81,2025-12-09,2026-01-22,Outbound,Omitted,Premium Support,Services,24000,3504.1215,True,False,False
+OPP-00201,ACCT-0042,P-200,Prospecting,0.15,77316.51,2025-07-16,2025-10-04,Partner,Commit,Data Integration,Software,54000,11597.476499999999,True,False,False
+OPP-00202,ACCT-0039,P-500,Negotiation,0.75,32291.03,2025-01-06,2025-04-02,Outbound,Pipeline,Governance Add-On,Software,18000,24218.2725,True,False,False
+OPP-00203,ACCT-0086,P-100,Proposal,0.55,133245.28,2025-03-23,2025-07-24,Partner,Pipeline,Analytics Platform,Software,72000,73284.90400000001,True,False,False
+OPP-00204,ACCT-0082,P-300,Proposal,0.55,55809.14,2025-04-24,2025-07-09,Renewal,Best Case,Premium Support,Services,24000,30695.027000000002,True,False,False
+OPP-00205,ACCT-0059,P-500,Proposal,0.55,40453.1,2025-12-26,2026-06-04,Expansion,Best Case,Governance Add-On,Software,18000,22249.205,True,False,False
+OPP-00206,ACCT-0032,P-500,Closed Won,1.0,25772.56,2025-02-11,2025-07-15,Partner,Pipeline,Governance Add-On,Software,18000,25772.56,False,True,False
+OPP-00207,ACCT-0073,P-100,Prospecting,0.15,72271.75,2025-10-08,2026-03-06,Expansion,Best Case,Analytics Platform,Software,72000,10840.762499999999,True,False,False
+OPP-00208,ACCT-0022,P-300,Closed Won,1.0,44172.4,2025-08-15,2025-10-03,Expansion,Omitted,Premium Support,Services,24000,44172.4,False,True,False
+OPP-00209,ACCT-0012,P-500,Proposal,0.55,15856.25,2025-01-29,2025-06-14,Renewal,Omitted,Governance Add-On,Software,18000,8720.9375,True,False,False
+OPP-00210,ACCT-0073,P-100,Proposal,0.55,137933.29,2025-12-11,2026-03-19,Renewal,Commit,Analytics Platform,Software,72000,75863.30950000002,True,False,False
+OPP-00211,ACCT-0001,P-200,Negotiation,0.75,67657.98,2025-01-24,2025-06-01,Inbound,Pipeline,Data Integration,Software,54000,50743.485,True,False,False
+OPP-00212,ACCT-0009,P-400,Prospecting,0.15,71845.24,2025-07-29,2025-10-03,Renewal,Commit,Implementation Services,Services,36000,10776.786,True,False,False
+OPP-00213,ACCT-0049,P-400,Closed Won,1.0,47065.67,2026-04-10,2026-08-04,Expansion,Best Case,Implementation Services,Services,36000,47065.67,False,True,False
+OPP-00214,ACCT-0084,P-300,Prospecting,0.15,37811.39,2025-10-03,2026-01-31,Outbound,Pipeline,Premium Support,Services,24000,5671.7085,True,False,False
+OPP-00215,ACCT-0003,P-300,Proposal,0.55,33413.38,2026-01-04,2026-06-12,Renewal,Best Case,Premium Support,Services,24000,18377.359,True,False,False
+OPP-00216,ACCT-0032,P-400,Qualification,0.3,82456.85,2025-05-22,2025-07-29,Inbound,Pipeline,Implementation Services,Services,36000,24737.055,True,False,False
+OPP-00217,ACCT-0085,P-400,Negotiation,0.75,38561.98,2026-03-29,2026-04-22,Inbound,Pipeline,Implementation Services,Services,36000,28921.485,True,False,False
+OPP-00218,ACCT-0077,P-100,Proposal,0.55,77636.5,2025-12-11,2026-01-12,Inbound,Omitted,Analytics Platform,Software,72000,42700.075000000004,True,False,False
+OPP-00219,ACCT-0057,P-200,Proposal,0.55,48342.81,2026-01-22,2026-02-25,Partner,Best Case,Data Integration,Software,54000,26588.5455,True,False,False
+OPP-00220,ACCT-0074,P-300,Negotiation,0.75,25549.97,2026-01-31,2026-05-13,Outbound,Best Case,Premium Support,Services,24000,19162.4775,True,False,False
+OPP-00221,ACCT-0053,P-300,Qualification,0.3,52547.98,2025-10-13,2026-04-02,Outbound,Omitted,Premium Support,Services,24000,15764.394,True,False,False
+OPP-00222,ACCT-0072,P-400,Prospecting,0.15,72905.69,2025-06-26,2025-10-21,Partner,Omitted,Implementation Services,Services,36000,10935.8535,True,False,False
+OPP-00223,ACCT-0053,P-200,Qualification,0.3,79847.53,2025-04-05,2025-09-09,Outbound,Commit,Data Integration,Software,54000,23954.259,True,False,False
+OPP-00224,ACCT-0019,P-400,Closed Won,1.0,84370.53,2025-10-15,2026-02-17,Expansion,Best Case,Implementation Services,Services,36000,84370.53,False,True,False
+OPP-00225,ACCT-0050,P-200,Qualification,0.3,122250.37,2025-06-19,2025-07-29,Partner,Pipeline,Data Integration,Software,54000,36675.111,True,False,False
+OPP-00226,ACCT-0069,P-200,Prospecting,0.15,92076.13,2025-07-13,2026-01-03,Inbound,Best Case,Data Integration,Software,54000,13811.4195,True,False,False
+OPP-00227,ACCT-0076,P-500,Qualification,0.3,21250.42,2025-04-17,2025-07-31,Inbound,Best Case,Governance Add-On,Software,18000,6375.125999999999,True,False,False
+OPP-00228,ACCT-0025,P-100,Closed Won,1.0,162019.6,2026-01-22,2026-06-13,Expansion,Best Case,Analytics Platform,Software,72000,162019.6,False,True,False
+OPP-00229,ACCT-0051,P-200,Proposal,0.55,71072.53,2026-02-02,2026-05-05,Expansion,Commit,Data Integration,Software,54000,39089.891500000005,True,False,False
+OPP-00230,ACCT-0040,P-300,Qualification,0.3,35172.17,2026-03-28,2026-08-22,Renewal,Commit,Premium Support,Services,24000,10551.651,True,False,False
+OPP-00231,ACCT-0027,P-300,Qualification,0.3,51891.56,2025-01-24,2025-07-07,Outbound,Pipeline,Premium Support,Services,24000,15567.467999999999,True,False,False
+OPP-00232,ACCT-0034,P-500,Closed Lost,0.0,20998.56,2025-10-24,2026-02-27,Outbound,Commit,Governance Add-On,Software,18000,0.0,False,False,True
+OPP-00233,ACCT-0030,P-400,Negotiation,0.75,58090.48,2025-05-06,2025-09-30,Partner,Commit,Implementation Services,Services,36000,43567.86,True,False,False
+OPP-00234,ACCT-0063,P-400,Proposal,0.55,34063.74,2026-01-11,2026-05-01,Expansion,Omitted,Implementation Services,Services,36000,18735.057,True,False,False
+OPP-00235,ACCT-0024,P-500,Closed Lost,0.0,12765.45,2025-01-31,2025-07-04,Inbound,Pipeline,Governance Add-On,Software,18000,0.0,False,False,True
+OPP-00236,ACCT-0001,P-400,Prospecting,0.15,27681.98,2025-11-19,2026-02-06,Outbound,Pipeline,Implementation Services,Services,36000,4152.297,True,False,False
+OPP-00237,ACCT-0028,P-500,Proposal,0.55,31788.45,2025-01-31,2025-07-28,Expansion,Omitted,Governance Add-On,Software,18000,17483.647500000003,True,False,False
+OPP-00238,ACCT-0085,P-400,Prospecting,0.15,49314.33,2025-09-30,2026-03-10,Inbound,Commit,Implementation Services,Services,36000,7397.1494999999995,True,False,False
+OPP-00239,ACCT-0069,P-300,Prospecting,0.15,49459.04,2026-02-21,2026-07-01,Outbound,Pipeline,Premium Support,Services,24000,7418.856,True,False,False
+OPP-00240,ACCT-0013,P-500,Prospecting,0.15,28283.36,2025-04-09,2025-10-04,Partner,Commit,Governance Add-On,Software,18000,4242.504,True,False,False
+OPP-00241,ACCT-0051,P-100,Proposal,0.55,117990.27,2025-07-27,2025-12-11,Outbound,Commit,Analytics Platform,Software,72000,64894.64850000001,True,False,False
+OPP-00242,ACCT-0088,P-100,Negotiation,0.75,58581.06,2026-03-16,2026-04-13,Renewal,Omitted,Analytics Platform,Software,72000,43935.795,True,False,False
+OPP-00243,ACCT-0071,P-400,Prospecting,0.15,28609.23,2025-01-05,2025-03-09,Renewal,Commit,Implementation Services,Services,36000,4291.3845,True,False,False
+OPP-00244,ACCT-0073,P-100,Closed Won,1.0,75750.58,2026-04-16,2026-05-16,Expansion,Omitted,Analytics Platform,Software,72000,75750.58,False,True,False
+OPP-00245,ACCT-0035,P-100,Closed Lost,0.0,160113.27,2025-12-17,2026-03-18,Expansion,Pipeline,Analytics Platform,Software,72000,0.0,False,False,True
+OPP-00246,ACCT-0023,P-300,Prospecting,0.15,21656.05,2025-04-17,2025-10-04,Renewal,Pipeline,Premium Support,Services,24000,3248.4075,True,False,False
+OPP-00247,ACCT-0039,P-200,Negotiation,0.75,99079.8,2025-10-18,2026-02-14,Expansion,Commit,Data Integration,Software,54000,74309.85,True,False,False
+OPP-00248,ACCT-0050,P-200,Closed Won,1.0,82424.92,2025-12-19,2026-01-28,Partner,Pipeline,Data Integration,Software,54000,82424.92,False,True,False
+OPP-00249,ACCT-0013,P-400,Qualification,0.3,61525.63,2025-02-08,2025-05-26,Expansion,Omitted,Implementation Services,Services,36000,18457.689,True,False,False
+OPP-00250,ACCT-0042,P-100,Negotiation,0.75,108616.04,2026-02-06,2026-06-21,Partner,Omitted,Analytics Platform,Software,72000,81462.03,True,False,False
+OPP-00251,ACCT-0056,P-200,Negotiation,0.75,43198.09,2025-12-05,2026-04-01,Expansion,Commit,Data Integration,Software,54000,32398.567499999997,True,False,False
+OPP-00252,ACCT-0032,P-100,Prospecting,0.15,136471.32,2025-03-20,2025-07-15,Outbound,Omitted,Analytics Platform,Software,72000,20470.698,True,False,False
+OPP-00253,ACCT-0041,P-300,Prospecting,0.15,34278.91,2025-01-03,2025-04-11,Partner,Pipeline,Premium Support,Services,24000,5141.8365,True,False,False
+OPP-00254,ACCT-0017,P-100,Qualification,0.3,116697.24,2025-08-18,2026-01-27,Renewal,Pipeline,Analytics Platform,Software,72000,35009.172,True,False,False
+OPP-00255,ACCT-0004,P-100,Qualification,0.3,122153.52,2025-02-17,2025-08-08,Partner,Omitted,Analytics Platform,Software,72000,36646.056,True,False,False
+OPP-00256,ACCT-0002,P-300,Proposal,0.55,46043.44,2026-02-03,2026-03-16,Expansion,Best Case,Premium Support,Services,24000,25323.892000000003,True,False,False
+OPP-00257,ACCT-0074,P-500,Prospecting,0.15,16073.46,2025-07-14,2025-09-15,Partner,Commit,Governance Add-On,Software,18000,2411.019,True,False,False
+OPP-00258,ACCT-0064,P-200,Prospecting,0.15,74894.17,2025-08-11,2025-11-09,Renewal,Pipeline,Data Integration,Software,54000,11234.1255,True,False,False
+OPP-00259,ACCT-0047,P-300,Closed Lost,0.0,36423.7,2026-01-05,2026-07-04,Expansion,Best Case,Premium Support,Services,24000,0.0,False,False,True
+OPP-00260,ACCT-0059,P-100,Prospecting,0.15,88659.37,2025-01-04,2025-05-05,Expansion,Omitted,Analytics Platform,Software,72000,13298.905499999999,True,False,False

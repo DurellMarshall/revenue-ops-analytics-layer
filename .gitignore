@@ -1,0 +1,27 @@
+# Local/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Power BI temporary/cache files
+*.pbitmp
+*.tmp
+
+# Local portfolio source/reference files not meant for public GitHub
+docs/carrd_current.html
+docs/carrd_current_text.txt
+docs/june_2026_job_search_plan.md
+images/dashboard_screenshots/PBIX Photos.docx
+~$*.docx
+**/~$*.docx
+
+# Keep generated synthetic data and screenshots publishable for this portfolio repo.

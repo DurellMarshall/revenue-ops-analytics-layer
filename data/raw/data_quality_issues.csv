@@ -1,0 +1,19 @@
+issue_id,source_table,record_id,issue_type,severity,issue_description
+DQ-00001,contracts,CONT-00008,Missing Renewal Date,High,"Contract end date is missing, preventing renewal exposure reporting."
+DQ-00002,contracts,CONT-00009,Invalid ARR,Critical,Contract ARR is less than or equal to zero.
+DQ-00003,contracts,CONT-00015,Invalid ARR,Critical,Contract ARR is less than or equal to zero.
+DQ-00004,contracts,CONT-00035,Missing Renewal Date,High,"Contract end date is missing, preventing renewal exposure reporting."
+DQ-00005,contracts,CONT-00045,Missing Renewal Date,High,"Contract end date is missing, preventing renewal exposure reporting."
+DQ-00006,contracts,CONT-00050,Missing Renewal Date,High,"Contract end date is missing, preventing renewal exposure reporting."
+DQ-00007,contracts,CONT-00052,Invalid ARR,Critical,Contract ARR is less than or equal to zero.
+DQ-00008,contracts,CONT-00064,Invalid ARR,Critical,Contract ARR is less than or equal to zero.
+DQ-00009,contracts,CONT-00104,Missing Renewal Date,High,"Contract end date is missing, preventing renewal exposure reporting."
+DQ-00010,contracts,CONT-00117,Invalid ARR,Critical,Contract ARR is less than or equal to zero.
+DQ-00011,contracts,CONT-00130,Missing Renewal Date,High,"Contract end date is missing, preventing renewal exposure reporting."
+DQ-00012,contracts,CONT-00135,Missing Renewal Date,High,"Contract end date is missing, preventing renewal exposure reporting."
+DQ-00013,accounts,ACCT-0011,Low Account Health,Medium,Account health score is low and may require retention review.
+DQ-00014,accounts,ACCT-0052,Low Account Health,Medium,Account health score is low and may require retention review.
+DQ-00015,accounts,ACCT-0065,Low Account Health,Medium,Account health score is low and may require retention review.
+DQ-00016,accounts,ACCT-0056,Low Account Health,Medium,Account health score is low and may require retention review.
+DQ-00017,accounts,ACCT-0090,Low Account Health,Medium,Account health score is low and may require retention review.
+DQ-00018,accounts,ACCT-0017,Low Account Health,Medium,Account health score is low and may require retention review.
